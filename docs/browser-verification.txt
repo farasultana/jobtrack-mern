@@ -1,0 +1,6 @@
+PASS: Create + list + reload (test repository).
+PASS: Edit and update application status.
+PASS: Search and filter.
+PASS: Delete and refresh.
+PASS: Mobile viewport (no horizontal overflow).
+PASS: No uncaught browser exceptions.

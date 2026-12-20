@@ -1,0 +1,14 @@
+{
+  "name": "jobtrack",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["server", "client"],
+  "scripts": {
+    "server": "npm run dev -w server",
+    "client": "npm run dev -w client",
+    "test": "npm run test -w server",
+    "test:db": "npm run test:db -w server",
+    "build": "npm run build -w client"
+  },
+  "engines": { "node": ">=20.19.0" }
+}
